@@ -1,0 +1,14 @@
+# xcp-core
+
+> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [xcp-core](https://docs.rs/xcp-core): v?, 
+
+## Docs
+
+- [xcp-core site](https://xcp-core.wyattau.com/)
+- [Source](https://github.com/WyattAu/xcp-core)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
