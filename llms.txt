@@ -1,10 +1,10 @@
 # xcp-core
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> XCP on CAN: Universal Measurement and Calibration Protocol: commands, responses, DAQ lists. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [xcp-core](https://docs.rs/xcp-core): v?, 
+- [xcp-core](https://docs.rs/xcp-core): v0.1.1, XCP on CAN: Universal Measurement and Calibration Protocol: commands, responses, DAQ lists
 
 ## Docs
 
