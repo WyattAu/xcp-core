@@ -85,3 +85,14 @@ checked in CI.
 ## License
 
 MIT OR Apache-2.0: see LICENSE-MIT and LICENSE-APACHE.
+
+## Where the truth lives
+
+| Concern | File |
+|---|---|
+| Scope and requirements contract | `REQUIREMENTS.md` |
+| Security policy and reporting | `SECURITY.md` |
+| Crate manifest | `Cargo.toml` |
+| Implementation | `src/` |
+| Fuzz harnesses | `fuzz/` |
+| Change history | `CHANGELOG.md` |

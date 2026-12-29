@@ -1,0 +1,10 @@
+# xcp-core
+
+> [![Estate integration](https://github.com/WyattAu/estate-integration/actions/workflows/ci.yml/badge.svg)](https://github.com/WyattAu/estate-integration/actions/workflows/ci.yml)
+
+- [CHANGELOG.md](CHANGELOG.md)
+- [Cargo.toml](Cargo.toml)
+- [REQUIREMENTS.md](REQUIREMENTS.md)
+- [SECURITY.md](SECURITY.md)
+- [fuzz](fuzz/)
+- [src](src/)
